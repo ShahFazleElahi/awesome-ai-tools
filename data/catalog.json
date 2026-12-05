@@ -99,6 +99,13 @@
   },
   {
     "category": "Coding",
+    "name": "Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "access": "Local client",
+    "description": "Desktop AI workspace that gives coding agents the project notes and acceptance criteria for repository tasks."
+  },
+  {
+    "category": "Coding",
     "name": "Zed",
     "url": "https://zed.dev/",
     "access": "Local client",

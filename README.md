@@ -64,6 +64,7 @@ Selected background references: [Hugging Face local apps](https://huggingface.co
 | [Continue](https://www.continue.dev/) | Local client | Editor coding assistance with configurable models. |
 | [Cline](https://cline.bot/) | Local client | Coding agent for editor workflows; review tool approvals. |
 | [OpenCode](https://opencode.ai/) | Local client | Terminal coding agent with selectable model providers. |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Local client | Desktop AI workspace that gives coding agents the project notes and acceptance criteria for repository tasks. |
 | [Zed](https://zed.dev/) | Local client | Code editor with optional AI integration. |
 | [Tabnine](https://www.tabnine.com/) | Hosted or self-hosted | Code assistance for development teams. |
 
