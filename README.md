@@ -105,6 +105,7 @@ Selected background references: [Hugging Face local apps](https://huggingface.co
 | [Pydantic AI](https://ai.pydantic.dev/) | Library | Build typed agent workflows in Python. |
 | [CrewAI](https://docs.crewai.com/) | Library | Coordinate multiple agents and tasks. |
 | [n8n](https://n8n.io/) | Hosted or self-hosted | Connect automation workflows to model APIs. |
+| [FairValid MCP](https://github.com/moonlitnayeem/fairvalid-ai) | Hosted MCP; account and shared credits | Connect agents to supplied-address email verification and bounded work-contact lookup. |
 
 ## Retrieval & search
 

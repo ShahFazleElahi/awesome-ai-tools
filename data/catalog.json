@@ -280,6 +280,13 @@
     "description": "Connect automation workflows to model APIs."
   },
   {
+    "category": "Frameworks & automation",
+    "name": "FairValid MCP",
+    "url": "https://github.com/moonlitnayeem/fairvalid-ai",
+    "access": "Hosted MCP; account and shared credits",
+    "description": "Connect agents to supplied-address email verification and bounded work-contact lookup."
+  },
+  {
     "category": "Retrieval & search",
     "name": "Qdrant",
     "url": "https://qdrant.tech/",
