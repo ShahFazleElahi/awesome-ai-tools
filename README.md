@@ -90,6 +90,7 @@ Selected background references: [Hugging Face local apps](https://huggingface.co
 | [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/) | API | Access supported model inference providers. |
 | [OpenRouter](https://openrouter.ai/) | API | Route requests across available model providers. |
 | [LiteLLM](https://docs.litellm.ai/) | Self-hosted | Unify access to multiple model APIs. |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted | Self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing. |
 | [Groq](https://console.groq.com/docs/) | API | Hosted inference for supported models. |
 | [Replicate](https://replicate.com/) | API | Run hosted models through an API. |
 

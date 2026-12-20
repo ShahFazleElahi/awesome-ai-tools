@@ -211,6 +211,13 @@
   },
   {
     "category": "APIs & gateways",
+    "name": "ai-panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "access": "Self-hosted",
+    "description": "Self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing."
+  },
+  {
+    "category": "APIs & gateways",
     "name": "Groq",
     "url": "https://console.groq.com/docs/",
     "access": "API",
