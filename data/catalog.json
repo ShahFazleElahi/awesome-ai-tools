@@ -432,5 +432,12 @@
     "url": "https://www.audacityteam.org/",
     "access": "Local",
     "description": "Audio editing with optional AI-related plugins."
+  },
+  {
+    "category": "Video",
+    "name": "LobbyClip",
+    "url": "https://www.lobbyclip.com/",
+    "access": "Hosted",
+    "description": "Creates short Hotel Lobby-style duo videos from two photos; paid per video."
   }
 ]
