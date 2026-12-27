@@ -1,10 +1,10 @@
 # Awesome AI Tools
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Catalog](https://img.shields.io/badge/Tools-62-059669)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Catalog](https://img.shields.io/badge/Tools-63-059669)
 
 A curated directory of AI tools for developers, researchers and creators. Find tools by purpose and deployment model, with direct links to official product sites or documentation.
 
-**62 resources across 8 categories.** No API key or external dependency is required to search the catalog.
+**63 resources across 9 categories.** No API key or external dependency is required to search the catalog.
 
 ## Contents
 
@@ -16,6 +16,7 @@ A curated directory of AI tools for developers, researchers and creators. Find t
 - [Retrieval & search](#retrieval--search)
 - [Evaluation & observability](#evaluation--observability)
 - [Images & audio](#images--audio)
+- [Video](#video)
 
 ## Quick start
 
@@ -142,6 +143,12 @@ Selected background references: [Hugging Face local apps](https://huggingface.co
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Library | Optimized Whisper transcription implementation. |
 | [ElevenLabs](https://elevenlabs.io/) | Hosted | Speech synthesis; obtain consent for voice use. |
 | [Audacity](https://www.audacityteam.org/) | Local | Audio editing with optional AI-related plugins. |
+
+## Video
+
+| Tool | Access | Use case |
+| --- | --- | --- |
+| [LobbyClip](https://www.lobbyclip.com/) | Hosted | Creates short Hotel Lobby-style duo videos from two photos; paid per video. |
 
 ## Contributing
 
