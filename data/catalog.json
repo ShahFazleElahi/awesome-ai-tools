@@ -56,6 +56,13 @@
     "description": "Find research papers and citation relationships."
   },
   {
+    "category": "Chat & research",
+    "name": "Seb AI",
+    "url": "https://sebaioffical.lovable.app",
+    "access": "Hosted",
+    "description": "Free AI chat assistant by Seb AI Inc, no sign-up needed; free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models."
+  },
+  {
     "category": "Coding",
     "name": "GitHub Copilot",
     "url": "https://github.com/features/copilot",
