@@ -1,10 +1,10 @@
 # Awesome AI Tools
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Catalog](https://img.shields.io/badge/Tools-62-059669)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Catalog](https://img.shields.io/badge/Tools-63-059669)
 
 A curated directory of AI tools for developers, researchers and creators. Find tools by purpose and deployment model, with direct links to official product sites or documentation.
 
-**62 resources across 8 categories.** No API key or external dependency is required to search the catalog.
+**63 resources across 8 categories.** No API key or external dependency is required to search the catalog.
 
 ## Contents
 
@@ -53,6 +53,7 @@ Selected background references: [Hugging Face local apps](https://huggingface.co
 | [Elicit](https://elicit.com/) | Hosted | Literature discovery and evidence extraction. |
 | [Consensus](https://consensus.app/) | Hosted | Search research literature by question. |
 | [Semantic Scholar](https://www.semanticscholar.org/) | Hosted | Find research papers and citation relationships. |
+| [Seb AI](https://sebaioffical.lovable.app) | Hosted | Free AI chat assistant by Seb AI Inc, no sign-up needed; free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models. |
 
 ## Coding
 
